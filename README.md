@@ -11,18 +11,11 @@ Static website for Sri Sumangali Events (Thiruvannamalai), refactored for mainta
 │   ├── reset.css       # Eric Meyer CSS reset v2.0
 │   └── styles.css      # Site styles, design tokens, and responsive rules
 ├── js/
-│   ├── audio.js        # Singleton background music controller (no UI)
 │   └── main.js         # Navbar toggle, smooth scrolling, contact form validation
-├── images/             # Image assets and background audio (carnatic-music.mp3)
+├── images/             # Image assets
 ├── vercel.json         # Vercel routing, security headers, and cache configuration
 └── .gitignore
 ```
-
-## Background Music & Autoplay Behavior
-
-- Uses the existing `/images/carnatic-music.mp3` audio track without displaying any music button or controls.
-- Managed as a single shared `HTMLAudioElement` (`window.__ssEventsBgAudio`) with `loop = true` and `preload = "auto"` to prevent duplicate instances or overlapping playback.
-- Attempts autoplay on page load. Because modern browsers (Chrome, Safari, Firefox, Edge) restrict unmuted autoplay before user interaction, any blocked playback promise is handled silently without console errors and automatically retries on the first valid user activation gesture (`pointerdown`, `click`, `keydown`, or `touchstart`).
 
 ## Local Preview
 

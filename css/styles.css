@@ -509,6 +509,9 @@ button.pink-btn:focus {
 .contact-form input[type="text"],
 .contact-form input[type="email"],
 .contact-form input[type="tel"] {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
   border: none;
   border-bottom: 1px solid var(--color-black);
   background: transparent;
@@ -523,24 +526,41 @@ button.pink-btn:focus {
 }
 
 .form-inline.contact-form {
-  display: inline-block;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px 24px;
+  max-width: 960px;
+  margin: 0 auto;
 }
 
 .form-field {
-  display: block;
-  margin-bottom: 4px;
+  display: inline-flex;
+  align-items: center;
+  flex: 1 1 200px;
+  max-width: 290px;
+  min-width: 0;
+  margin-bottom: 0;
+}
+
+.form-field label {
+  flex: 0 0 auto;
+  margin-bottom: 0;
 }
 
 .form-button {
+  flex-basis: 100%;
   display: block;
   font-size: 14px;
   font-weight: 600;
-  margin-top: 20px;
+  margin-top: 8px;
   padding: 0;
 }
 
 .form-feedback {
-  margin: 16px auto 0;
+  flex-basis: 100%;
+  margin: 4px auto 0;
   max-width: 520px;
   font-size: 15px;
   line-height: 1.5;

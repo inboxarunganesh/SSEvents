@@ -3,7 +3,7 @@
  * Replaces jQuery + Bootstrap JS with lightweight vanilla JavaScript.
  */
 (function initSiteInteractions() {
-  "use stric";
+  "use strict";
 
   /**
    * Accessible mobile navbar toggle (replaces Bootstrap 3 collapse plugin).
